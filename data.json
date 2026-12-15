@@ -1,5 +1,5 @@
 {
-  "UPDATED": "15 de diciembre de 2026, 13:37 (hora de Madrid)",
+  "UPDATED": "15 de diciembre de 2026, 15:24 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -18,10 +18,11 @@
   "KEY_FACTS": [
     {
       "label": "Voto del TCMV",
-      "value": "Sí, el 15 dic 2026, por mayoría cualificada. El reparto de votos no es público.",
+      "value": "Sí, el 15 dic 2026, por mayoría cualificada. Según un funcionario de la UE, 22 Estados votaron a favor, 1 se abstuvo, ninguno votó en contra y el resto no asistió (sin confirmar oficialmente). La hoja de votos por país no se ha publicado.",
       "src": [
         "rte",
-        "notan"
+        "notan",
+        "euofficial"
       ]
     },
     {
@@ -146,15 +147,15 @@
   "STEPS": [
     {
       "title": "Voto del TCMV sobre el borrador D120043/01: hecho (15 dic 2026)",
-      "detail": "Aprobado por mayoría cualificada (al menos 15 de 27 Estados y el 65 % de la población). El texto del borrador no es público."
+      "detail": "Aprobado por mayoría cualificada (al menos 15 de 27 Estados y el 65 % de la población). El texto del borrador no es público. Alemania ha confirmado su voto a favor; el de España no se ha hecho público."
     },
     {
       "title": "Adopción y publicación por la Comisión Europea: pendiente",
-      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión."
+      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión; un funcionario de la UE sitúa la aprobación, como muy tarde, a finales de enero de 2027."
     },
     {
       "title": "Homologación UE de tipo concedida por el RDW: pendiente",
-      "detail": "Notificada a los Países Bajos o publicada en el Diario Oficial, la decisión autoriza al RDW a conceder la homologación válida en toda la UE."
+      "detail": "Notificada a los Países Bajos o publicada en el Diario Oficial, la decisión autoriza al RDW a conceder la homologación válida en toda la UE. El RDW (15 dic) enumera los pasos siguientes: traducción del acto a todas las lenguas oficiales de la UE, publicación en el Diario Oficial y modificación de la homologación existente, un trámite administrativo."
     },
     {
       "title": "Activación por actualización inalámbrica (OTA): pendiente",
@@ -349,6 +350,38 @@
   "STATEMENTS": [
     {
       "date": "15 dic 2026",
+      "who": "RDW (Países Bajos)",
+      "what": "En una nota explicativa afirma que Tesla Assisted Driving «está aprobado para su uso en toda la Unión Europea» desde el 15 dic 2026, tras una decisión de la Comisión Europea. Enumera como pasos siguientes la traducción del acto, su publicación en el Diario Oficial, la modificación de la homologación por el RDW y el despliegue de Tesla, solo para HW4 o posterior.",
+      "src": [
+        "rdwdec"
+      ]
+    },
+    {
+      "date": "15 dic 2026",
+      "who": "Funcionario de la UE (titulares de agencia)",
+      "what": "Según titulares atribuidos a un funcionario de la UE, 22 Estados votaron a favor, 1 se abstuvo, ninguno votó en contra y el resto no asistió; la aprobación a escala UE se espera, como muy tarde, a finales de enero de 2027. No es la hoja de votos oficial (sin confirmar oficialmente).",
+      "src": [
+        "euofficial"
+      ]
+    },
+    {
+      "date": "15 dic 2026",
+      "who": "Ministerio Federal de Transportes de Alemania (Steffen Bilger)",
+      "what": "Confirma que Alemania votó a favor de la homologación para toda la UE. Bilger: «La decisión de hoy es un paso importante para la movilidad del futuro en Europa». Recuerda que la base fue el compromiso alemán: límite del margen de velocidad y denominación clara como sistema de asistencia.",
+      "src": [
+        "bmv"
+      ]
+    },
+    {
+      "date": "15 dic 2026",
+      "who": "Philippe Tabarot, ministro de Transportes de Francia (X)",
+      "what": "«Acoge con satisfacción» el voto a favor del despliegue del sistema de Tesla y afirma que Francia logró varias modificaciones técnicas para adaptarlo a las condiciones de circulación y a las normas de seguridad europeas.",
+      "src": [
+        "xtabarot"
+      ]
+    },
+    {
+      "date": "15 dic 2026",
       "who": "Tesla Europe (X)",
       "what": "«EU countries have voted to approve Assisted Driving across the continent». Y en otra publicación: «Rollout will begin once the European Commission publishes approval – the software is ready to go». No da fecha.",
       "src": [
@@ -426,7 +459,7 @@
     }
   ],
   "SPAIN_UNKNOWN": [
-    "Cómo votó España el 15 dic: el reparto de votos no se ha publicado.",
+    "Cómo votó España el 15 dic: la hoja de votos por país no se ha publicado. El recuento atribuido a un funcionario de la UE (22 a favor, 1 abstención, ningún voto en contra) no identifica a los países.",
     "Fecha de llegada, posición en la cola de países y si España estará en la primera tanda.",
     "Precio y condiciones en España (99 €/mes y prueba gratuita: sin confirmar).",
     "Las normas españolas de tráfico siguen aplicándose; no se ha encontrado un límite específico como el de Rumanía, donde el código prohíbe soltar el volante."
@@ -544,22 +577,27 @@
   ],
   "WATCH": [
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial.",
       "src": [
         "comit",
-        "notan"
+        "notan",
+        "rdwdec",
+        "euofficial"
       ]
     },
     {
-      "front": "Hoja de votos por país, incluido el voto de España.",
+      "front": "Hoja de votos por país, incluido el voto de España (Alemania ha confirmado su voto a favor y El País informa de que Francia también votó a favor).",
       "src": [
-        "notan"
+        "notan",
+        "bmv",
+        "elpais"
       ]
     },
     {
-      "front": "Ampliación de la homologación del RDW a los 27 Estados.",
+      "front": "Ampliación de la homologación del RDW a los 27 Estados, tras la traducción y publicación del acto.",
       "src": [
-        "rdwapr"
+        "rdwapr",
+        "rdwdec"
       ]
     },
     {
@@ -762,6 +800,31 @@
       "title": "Tesla Europe en X, 4 dic: seguridad en 12 países de la UE",
       "site": "X (@teslaeurope)",
       "url": "https://x.com/i/status/2128765632338354667"
+    },
+    "rdwdec": {
+      "title": "RDW explanation of European type approval for Tesla Assisted Driving (TAD) (15 dic 2026)",
+      "site": "RDW",
+      "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
+    },
+    "bmv": {
+      "title": "BMV: Wichtiger Schritt für die Mobilität der Zukunft in Europa (15 dic 2026)",
+      "site": "BMV (Alemania)",
+      "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html"
+    },
+    "xtabarot": {
+      "title": "Philippe Tabarot en X: Francia acoge con satisfacción el voto a favor del sistema de Tesla (15 dic 2026)",
+      "site": "X (@PhilippeTabarot)",
+      "url": "https://x.com/PhilippeTabarot/status/2132803202512785856"
+    },
+    "euofficial": {
+      "title": "EU Official: 22 voted in favour, 1 abstained, none voted against; approval expected by end of January 2027 at the latest (15 dic 2026)",
+      "site": "StockHub (titular de agencia)",
+      "url": "https://stockhub.kr/en/news/news_97507c07aba7"
+    },
+    "elpais": {
+      "title": "Tesla consigue la autorización de la UE para desplegar la conducción asistida en toda Europa (15 dic 2026)",
+      "site": "El País",
+      "url": "https://elpais.com/economia/2026-12-15/tesla-consigue-la-autorizacion-previa-de-la-ue-para-desplegar-la-conduccion-asistida-en-toda-europa.html"
     }
   }
 }

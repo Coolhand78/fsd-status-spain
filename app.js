@@ -179,7 +179,7 @@
   }
   function sReq(d) {
     return section("s9", "9 · Requisitos", "Quién podrá usarlo", [
-      facts(d.REQUIREMENTS), el("h3", { text: "En mi caso: un Model 3 Highland de 2025" }), facts(d.MY_CAR)
+      facts(d.REQUIREMENTS), el("h3", { text: "¿Y tu coche? HW4 y HW3" }), facts(d.MY_CAR)
     ]);
   }
   function sMove(d) {

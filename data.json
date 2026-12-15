@@ -176,7 +176,7 @@
       ]
     },
     {
-      "text": "La serie 02 de enmiendas del Reglamento ONU R171 (DCAS) fue adoptada por el WP.29 el 24 jun 2026. No está en el camino crítico de esta decisión. Su fecha de entrada en vigor está en disputa: el 27 dic 2026 según el cálculo del ministerio de Transportes británico, o finales de enero de 2027 según otras fuentes. Muse mencionaba también el 24 dic.",
+      "text": "La serie 02 de enmiendas del Reglamento ONU R171 (DCAS) fue adoptada por el WP.29 el 24 jun 2026. No está en el camino crítico de esta decisión. Su fecha de entrada en vigor está en disputa: el 27 dic 2026 según el cálculo del ministerio de Transportes británico, o finales de enero de 2027 según otras fuentes.",
       "src": [
         "regvault",
         "ukr171"
@@ -345,7 +345,7 @@
       ]
     }
   ],
-  "ROLLOUT_NOTE": "Las fechas de los primeros coches en Bélgica, Eslovenia, Finlandia e Italia proceden del informe de Muse y no las he verificado de forma independiente.",
+  "ROLLOUT_NOTE": "Las fechas de los primeros coches en Bélgica, Eslovenia, Finlandia e Italia proceden de un informe de terceros y no están verificadas de forma independiente.",
   "STATEMENTS": [
     {
       "date": "15 dic 2026",
@@ -411,7 +411,7 @@
     },
     {
       "label": "Opinión pública",
-      "value": "En una encuesta de Caliber con 5.009 conductores de seis países, compartida con Reuters, el 63 % de los encuestados en España apoyaba el sistema (media de los seis países: 52 %). La fecha del 11 dic es la que da Muse; el artículo que encontré es del 12 dic.",
+      "value": "En una encuesta de Caliber con 5.009 conductores de seis países, compartida con Reuters, el 63 % de los encuestados en España apoyaba el sistema (media de los seis países: 52 %). El artículo que la recoge está fechado el 12 dic.",
       "src": [
         "caliber"
       ]
@@ -429,7 +429,7 @@
     "Cómo votó España el 15 dic: el reparto de votos no se ha publicado.",
     "Fecha de llegada, posición en la cola de países y si España estará en la primera tanda.",
     "Precio y condiciones en España (99 €/mes y prueba gratuita: sin confirmar).",
-    "Las normas españolas de tráfico siguen aplicándose; no he encontrado un límite específico como el de Rumanía, donde el código prohíbe soltar el volante."
+    "Las normas españolas de tráfico siguen aplicándose; no se ha encontrado un límite específico como el de Rumanía, donde el código prohíbe soltar el volante."
   ],
   "REQUIREMENTS": [
     {
@@ -498,10 +498,19 @@
   ],
   "MY_CAR": [
     {
-      "label": "Hardware",
-      "value": "Según Corriere della Sera (citado por TAD Tracker), los Model 3 desde finales de 2023 llevan HW4, así que un Highland de marzo de 2025 debería cumplirlo. Se comprueba en Controles › Software › Información adicional del vehículo.",
+      "label": "Si tienes un Model 3 o Model Y con HW4",
+      "value": "Los coches con HW4 (AI4) o posterior son los que podrán usar Tesla Assisted Driving. Según Corriere della Sera (citado por TAD Tracker), los Model 3 fabricados desde finales de 2023 llevan HW4. Puedes comprobar el hardware de tu coche en Controles › Software › Información adicional del vehículo.",
       "src": [
         "tad"
+      ]
+    },
+    {
+      "label": "Si tu coche tiene HW3",
+      "value": "Los coches HW3 quedan fuera del despliegue actual. Hoy tienen «Tesla Assisted Driving Basic» y FSD v14 Lite no está en Europa, así que no hay fecha para ellos.",
+      "src": [
+        "rdwnov",
+        "rdw16",
+        "ev"
       ]
     },
     {
@@ -590,8 +599,8 @@
   "CONCLUSION": "Las primeras activaciones en España llegarían probablemente a principios o mediados de enero de 2027 para propietarios HW4 con acceso anticipado, y la disponibilidad amplia entre finales de enero y febrero; en febrero entero si se sigue el ritmo de BlueCruise. Tesla no ha anunciado ninguna fecha para España.",
   "SOURCES": {
     "muse": {
-      "title": "Informe de Muse «Despliegue del FSD en Europa y España» (revisión semanal de los lunes)",
-      "site": "Muse",
+      "title": "Informe de terceros sobre el despliegue del FSD en Europa y España",
+      "site": "Informe de terceros",
       "url": "https://muse.ai/s/despliegue-del-fsd-en-europa-y-espana-pz7lxrxkxdxqxwx09/bc_Hq5mDA30b881Xs3lyzR1gDXWvRdiLs4VdIzt3u7M"
     },
     "reuters": {

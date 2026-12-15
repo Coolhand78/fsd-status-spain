@@ -114,3 +114,15 @@ ul.srcs .site{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
 .loading,.error{padding:40px 0;text-align:center;color:var(--muted)}
 .error{color:var(--warn)}
 @media print{.top,nav.toc,.tabs{display:none}section{box-shadow:none;break-inside:avoid}}
+
+/* Banner de cabecera */
+.banner{padding-top:14px}
+.banner figure{margin:0;position:relative}
+.banner img{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line);background:var(--card)}
+.banner figcaption{position:absolute;right:8px;bottom:8px;font-size:.68rem;line-height:1;color:#fff;background:rgba(0,0,0,.45);padding:4px 7px;border-radius:6px;backdrop-filter:blur(4px)}
+main h1{margin-top:20px}
+@media(max-width:620px){
+  .banner{padding-left:0;padding-right:0;padding-top:0}
+  .banner img{border-radius:0;border-left:0;border-right:0;border-top:0}
+  .banner figcaption{right:6px;bottom:6px;font-size:.62rem}
+}

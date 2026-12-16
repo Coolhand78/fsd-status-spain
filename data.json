@@ -1,5 +1,5 @@
 {
-  "UPDATED": "15 de diciembre de 2026, 15:24 (hora de Madrid)",
+  "UPDATED": "16 de diciembre de 2026, 11:14 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -18,11 +18,12 @@
   "KEY_FACTS": [
     {
       "label": "Voto del TCMV",
-      "value": "Sí, el 15 dic 2026, por mayoría cualificada. Según un funcionario de la UE, 22 Estados votaron a favor, 1 se abstuvo, ninguno votó en contra y el resto no asistió (sin confirmar oficialmente). La hoja de votos por país no se ha publicado.",
+      "value": "Sí, el 15 dic 2026, por mayoría cualificada. Según un funcionario de la UE, 22 Estados votaron a favor, 1 se abstuvo, ninguno votó en contra y el resto no asistió (sin confirmar oficialmente). Alemania, Francia y Luxemburgo han confirmado su voto a favor. La hoja de votos por país no se ha publicado.",
       "src": [
         "rte",
         "notan",
-        "euofficial"
+        "euofficial",
+        "acl"
       ]
     },
     {
@@ -42,10 +43,12 @@
     },
     {
       "label": "Precio",
-      "value": "99 €/mes (Países Bajos); 49 €/mes si ya tienes Enhanced Autopilot (lo recogen medios, sin confirmar por Tesla). Precio en España: sin publicar.",
+      "value": "99 €/mes (Países Bajos); 49 €/mes si ya tienes Enhanced Autopilot (lo recogen medios, sin confirmar por Tesla). Precio en España: Cinco Días afirma que la web española de Tesla anuncia 99 €/mes con IVA, pero la página de Tesla España consultada solo indica «Suscripción próximamente», sin precio (sin confirmar).",
       "src": [
         "tad",
-        "larazon"
+        "larazon",
+        "cincodias",
+        "teslaes"
       ]
     },
     {
@@ -147,7 +150,7 @@
   "STEPS": [
     {
       "title": "Voto del TCMV sobre el borrador D120043/01: hecho (15 dic 2026)",
-      "detail": "Aprobado por mayoría cualificada (al menos 15 de 27 Estados y el 65 % de la población). El texto del borrador no es público. Alemania ha confirmado su voto a favor; el de España no se ha hecho público."
+      "detail": "Aprobado por mayoría cualificada (al menos 15 de 27 Estados y el 65 % de la población). El texto del borrador no es público. Alemania, Francia y Luxemburgo han confirmado su voto a favor; el de España no se ha hecho público."
     },
     {
       "title": "Adopción y publicación por la Comisión Europea: pendiente",
@@ -348,6 +351,22 @@
   ],
   "ROLLOUT_NOTE": "Las fechas de los primeros coches en Bélgica, Eslovenia, Finlandia e Italia proceden de un informe de terceros y no están verificadas de forma independiente.",
   "STATEMENTS": [
+    {
+      "date": "15 dic 2026",
+      "who": "Elon Musk (X)",
+      "what": "Agradece a los países de la UE que votaron «de forma abrumadora» a favor de aprobar el FSD supervisado de Tesla en Europa, llamado allí Assisted Driving, y felicita al equipo de Tesla por años de análisis de apoyo.",
+      "src": [
+        "elonx"
+      ]
+    },
+    {
+      "date": "15 dic 2026",
+      "who": "Yuriko Backes, ministra de Movilidad de Luxemburgo",
+      "what": "Luxemburgo votó a favor. Según la ministra, el voto refleja el deseo de «apoyar el progreso tecnológico garantizando que la seguridad vial siga siendo nuestra prioridad absoluta».",
+      "src": [
+        "acl"
+      ]
+    },
     {
       "date": "15 dic 2026",
       "who": "RDW (Países Bajos)",
@@ -577,20 +596,22 @@
   ],
   "WATCH": [
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. Una cuenta de seguimiento en X informa de que una versión 2 del borrador (D120043/02) figura ya en el registro de comitología; no es el acto final (sin confirmar).",
       "src": [
         "comit",
         "notan",
         "rdwdec",
-        "euofficial"
+        "euofficial",
+        "tadwatch"
       ]
     },
     {
-      "front": "Hoja de votos por país, incluido el voto de España (Alemania ha confirmado su voto a favor y El País informa de que Francia también votó a favor).",
+      "front": "Hoja de votos por país, incluido el voto de España (Alemania y Luxemburgo han confirmado su voto a favor y El País informa de que Francia también votó a favor).",
       "src": [
         "notan",
         "bmv",
-        "elpais"
+        "elpais",
+        "acl"
       ]
     },
     {
@@ -608,10 +629,11 @@
       ]
     },
     {
-      "front": "Precio y prueba gratuita en España.",
+      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página).",
       "src": [
         "ugeek",
-        "lavanguardia"
+        "lavanguardia",
+        "cincodias"
       ]
     },
     {
@@ -825,6 +847,31 @@
       "title": "Tesla consigue la autorización de la UE para desplegar la conducción asistida en toda Europa (15 dic 2026)",
       "site": "El País",
       "url": "https://elpais.com/economia/2026-12-15/tesla-consigue-la-autorizacion-previa-de-la-ue-para-desplegar-la-conduccion-asistida-en-toda-europa.html"
+    },
+    "acl": {
+      "title": "Brussels gives the green light to Tesla's assisted driving (15 dic 2026)",
+      "site": "ACL (Luxemburgo)",
+      "url": "https://autotouring.acl.lu/en/brussels-gives-the-green-light-to-teslas-assisted-driving/"
+    },
+    "elonx": {
+      "title": "Mensaje de Elon Musk sobre el voto de la UE (15 dic 2026)",
+      "site": "X",
+      "url": "https://x.com/elonmusk/status/2132871227039416589"
+    },
+    "cincodias": {
+      "title": "La conducción asistida de Tesla da un paso decisivo hacia España tras el respaldo de la UE (15 dic 2026)",
+      "site": "Cinco Días",
+      "url": "https://cincodias.elpais.com/smartlife/motor/2026-12-15/la-conduccion-asistida-de-tesla-da-un-paso-decisivo-hacia-espana-tras-el-respaldo-de-la-ue.html"
+    },
+    "teslaes": {
+      "title": "Tesla Assisted Driving | Tesla España",
+      "site": "Tesla",
+      "url": "https://www.tesla.com/es_ES/tesla-assisted-driving"
+    },
+    "tadwatch": {
+      "title": "Aviso sobre la versión 2 del borrador D120043/02 en el registro de comitología (16 dic 2026)",
+      "site": "X (cuenta de seguimiento)",
+      "url": "https://x.com/i/status/2133135946723778899"
     }
   }
 }

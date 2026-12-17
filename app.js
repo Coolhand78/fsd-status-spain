@@ -219,7 +219,7 @@
       el("span", { class: "when", text: str(d.UPDATED) }),
       el("span", { class: "next", text: "Próxima actualización: " + str(d.NEXT_UPDATE) })
     ]));
-    app.appendChild(el("p", { class: "notice", text: "Resumen independiente para uso personal; no es una página oficial de Tesla ni de ningún organismo. Las cifras o fechas marcadas como «Estimación» o «Sin confirmar» no están confirmadas." }));
+    app.appendChild(el("p", { class: "notice", text: "Resumen independiente para uso personal; no es una página oficial de Tesla ni de ningún organismo. Las cifras o fechas marcadas como “Estimación” o “Sin confirmar” no están confirmadas." }));
     var toc = [["s1", "Resumen"], ["s2", "Datos"], ["s3", "Escenarios"], ["s4", "Anclas"], ["s5", "Pasos"], ["s6", "Países"], ["s7", "Tesla"], ["s8", "España"], ["s9", "Requisitos"], ["s10", "Fecha"], ["s11", "Seguimiento"], ["s12", "Conclusión"], ["fuentes", "Fuentes"]];
     app.appendChild(el("nav", { class: "toc", "aria-label": "Secciones" }, toc.map(function (t) { return el("a", { href: "#" + t[0], text: t[1] }); })));
     [sHero, sKey, sScen, sAnchors, sSteps, sCountries, sStatements, sSpain, sReq, sMove, sWatch].forEach(function (f) {

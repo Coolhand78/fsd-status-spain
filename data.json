@@ -1,20 +1,21 @@
 {
-  "UPDATED": "17 de diciembre de 2026, 11:18 (hora de Madrid)",
+  "UPDATED": "17 de diciembre de 2026, 19:14 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
     "lead": "Enero de 2027 es la ventana más probable para las primeras activaciones en los 15 países nuevos, España incluida. Febrero es la cola creíble si la Comisión va al ritmo del precedente de Ford BlueCruise. No hay fecha para España: Tesla no la ha dado.",
     "confidence": "Media (2 de 3)",
-    "quote": "«El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.»",
+    "quote": "“El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.”",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de «hacia mediados de enero».",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. A 17 dic por la tarde, el registro de comitología sigue mostrando el expediente en fase de dictamen positivo, sin decisión adoptada.",
     "src": [
       "xtesla2",
       "rte",
       "elespanol",
       "traficom",
       "comitvote",
-      "agence"
+      "agence",
+      "comit2"
     ]
   },
   "KEY_FACTS": [
@@ -46,7 +47,7 @@
     },
     {
       "label": "Precio",
-      "value": "99 €/mes (Países Bajos); 49 €/mes si ya tienes Enhanced Autopilot (lo recogen medios, sin confirmar por Tesla). Precio en España: Cinco Días afirma que la web española de Tesla anuncia 99 €/mes con IVA, pero la página de Tesla España consultada solo indica «Suscripción próximamente», sin precio (sin confirmar).",
+      "value": "99 €/mes (Países Bajos); 49 €/mes si ya tienes Enhanced Autopilot (lo recogen medios, sin confirmar por Tesla). Precio en España: Cinco Días afirma que la web española de Tesla anuncia 99 €/mes con IVA, pero la página de Tesla España consultada solo indica “Suscripción próximamente”, sin precio (sin confirmar).",
       "src": [
         "tad",
         "larazon",
@@ -157,11 +158,11 @@
     },
     {
       "title": "Adopción y publicación por la Comisión Europea: pendiente",
-      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, «hacia mediados de enero» según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027."
+      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. Comprobado el 17 dic por la tarde: el registro de comitología recoge el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; no consta ninguna decisión adoptada."
     },
     {
       "title": "Homologación UE de tipo concedida por el RDW: pendiente",
-      "detail": "Notificada a los Países Bajos o publicada en el Diario Oficial, la decisión autoriza al RDW a conceder la homologación válida en toda la UE. El RDW (15 dic) enumera los pasos siguientes: traducción del acto a todas las lenguas oficiales de la UE, publicación en el Diario Oficial y modificación de la homologación existente, un trámite administrativo. Según el funcionario citado por Agence Europe, el RDW convertiría su homologación provisional en una válida en toda la UE «aproximadamente una semana después» de la decisión."
+      "detail": "Notificada a los Países Bajos o publicada en el Diario Oficial, la decisión autoriza al RDW a conceder la homologación válida en toda la UE. El RDW (15 dic) enumera los pasos siguientes: traducción del acto a todas las lenguas oficiales de la UE, publicación en el Diario Oficial y modificación de la homologación existente, un trámite administrativo. Según el funcionario citado por Agence Europe, el RDW convertiría su homologación provisional en una válida en toda la UE “aproximadamente una semana después” de la decisión."
     },
     {
       "title": "Activación por actualización inalámbrica (OTA): pendiente",
@@ -196,7 +197,7 @@
       ]
     },
     {
-      "text": "Normas de tráfico nacionales: la Comisión recordó que siguen siendo competencia de cada Estado. En los países que exigen llevar las manos en el volante, el sistema «puede venderse, pero de facto no puede usarse»; según la Comisión, afecta a una minoría de Estados. No se ha encontrado una norma así en España.",
+      "text": "Normas de tráfico nacionales: la Comisión recordó que siguen siendo competencia de cada Estado. En los países que exigen llevar las manos en el volante, el sistema “puede venderse, pero de facto no puede usarse”; según la Comisión, afecta a una minoría de Estados. No se ha encontrado una norma así en España.",
       "src": [
         "agence",
         "dgt"
@@ -364,7 +365,7 @@
     {
       "date": "15 dic 2026",
       "who": "Elon Musk (X)",
-      "what": "Agradece a los países de la UE que votaron «de forma abrumadora» a favor de aprobar el FSD supervisado de Tesla en Europa, llamado allí Assisted Driving, y felicita al equipo de Tesla por años de análisis de apoyo.",
+      "what": "Agradece a los países de la UE que votaron “de forma abrumadora” a favor de aprobar el FSD supervisado de Tesla en Europa, llamado allí Assisted Driving, y felicita al equipo de Tesla por años de análisis de apoyo.",
       "src": [
         "elonx"
       ]
@@ -372,7 +373,7 @@
     {
       "date": "15 dic 2026",
       "who": "Yuriko Backes, ministra de Movilidad de Luxemburgo",
-      "what": "Luxemburgo votó a favor. Según la ministra, el voto refleja el deseo de «apoyar el progreso tecnológico garantizando que la seguridad vial siga siendo nuestra prioridad absoluta».",
+      "what": "Luxemburgo votó a favor. Según la ministra, el voto refleja el deseo de “apoyar el progreso tecnológico garantizando que la seguridad vial siga siendo nuestra prioridad absoluta”.",
       "src": [
         "acl"
       ]
@@ -380,7 +381,7 @@
     {
       "date": "15 dic 2026",
       "who": "RDW (Países Bajos)",
-      "what": "En una nota explicativa afirma que Tesla Assisted Driving «está aprobado para su uso en toda la Unión Europea» desde el 15 dic 2026, tras una decisión de la Comisión Europea. Enumera como pasos siguientes la traducción del acto, su publicación en el Diario Oficial, la modificación de la homologación por el RDW y el despliegue de Tesla, solo para HW4 o posterior.",
+      "what": "En una nota explicativa afirma que Tesla Assisted Driving “está aprobado para su uso en toda la Unión Europea” desde el 15 dic 2026, tras una decisión de la Comisión Europea. Enumera como pasos siguientes la traducción del acto, su publicación en el Diario Oficial, la modificación de la homologación por el RDW y el despliegue de Tesla, solo para HW4 o posterior.",
       "src": [
         "rdwdec"
       ]
@@ -396,7 +397,7 @@
     {
       "date": "15 dic 2026",
       "who": "Ministerio Federal de Transportes de Alemania (Steffen Bilger)",
-      "what": "Confirma que Alemania votó a favor de la homologación para toda la UE. Bilger: «La decisión de hoy es un paso importante para la movilidad del futuro en Europa». Recuerda que la base fue el compromiso alemán: límite del margen de velocidad y denominación clara como sistema de asistencia.",
+      "what": "Confirma que Alemania votó a favor de la homologación para toda la UE. Bilger: “La decisión de hoy es un paso importante para la movilidad del futuro en Europa”. Recuerda que la base fue el compromiso alemán: límite del margen de velocidad y denominación clara como sistema de asistencia.",
       "src": [
         "bmv"
       ]
@@ -404,7 +405,7 @@
     {
       "date": "15 dic 2026",
       "who": "Philippe Tabarot, ministro de Transportes de Francia (X)",
-      "what": "«Acoge con satisfacción» el voto a favor del despliegue del sistema de Tesla y afirma que Francia logró varias modificaciones técnicas para adaptarlo a las condiciones de circulación y a las normas de seguridad europeas.",
+      "what": "“Acoge con satisfacción” el voto a favor del despliegue del sistema de Tesla y afirma que Francia logró varias modificaciones técnicas para adaptarlo a las condiciones de circulación y a las normas de seguridad europeas.",
       "src": [
         "xtabarot"
       ]
@@ -412,7 +413,7 @@
     {
       "date": "15 dic 2026",
       "who": "Tesla Europe (X)",
-      "what": "«EU countries have voted to approve Assisted Driving across the continent». Y en otra publicación: «Rollout will begin once the European Commission publishes approval – the software is ready to go». No da fecha.",
+      "what": "“EU countries have voted to approve Assisted Driving across the continent”. Y en otra publicación: “Rollout will begin once the European Commission publishes approval – the software is ready to go”. No da fecha.",
       "src": [
         "xtesla1",
         "xtesla2"
@@ -421,7 +422,7 @@
     {
       "date": "4 dic 2026",
       "who": "Tesla Europe (X)",
-      "what": "Dice que desde abril el sistema ha sido «más de 3 veces más seguro que la conducción manual» en 226 millones de km en 12 países de la UE. Es una cifra de Tesla, no verificada de forma independiente.",
+      "what": "Dice que desde abril el sistema ha sido “más de 3 veces más seguro que la conducción manual” en 226 millones de km en 12 países de la UE. Es una cifra de Tesla, no verificada de forma independiente.",
       "src": [
         "xtesla3"
       ]
@@ -429,7 +430,7 @@
     {
       "date": "3 dic 2026",
       "who": "Elon Musk (junta de accionistas)",
-      "what": "«Probablemente obtendremos la aprobación en Europa… este mes, ojalá».",
+      "what": "“Probablemente obtendremos la aprobación en Europa… este mes, ojalá”.",
       "src": [
         "ev",
         "muse"
@@ -438,7 +439,7 @@
     {
       "date": "21 oct 2026",
       "who": "Elon Musk (resultados del tercer trimestre)",
-      "what": "«Me sorprendería que tardara más del primer trimestre [de 2027]». Reconoció que no depende de Tesla.",
+      "what": "“Me sorprendería que tardara más del primer trimestre [de 2027]”. Reconoció que no depende de Tesla.",
       "src": [
         "larazon",
         "ugeek"
@@ -480,10 +481,11 @@
     },
     {
       "label": "Web de Tesla en España",
-      "value": "Anuncia que la suscripción estará «disponible próximamente». Hoy solo se puede contratar Tesla Assisted Driving Basic.",
+      "value": "Anuncia que la suscripción estará “disponible próximamente”. Hoy solo se puede contratar Tesla Assisted Driving Basic. Comprobado el 17 dic 2026: la página sigue indicando “Suscripción próximamente”, sin precio.",
       "src": [
         "lavanguardia",
-        "ugeek"
+        "ugeek",
+        "evguru"
       ]
     }
   ],
@@ -496,7 +498,7 @@
   "REQUIREMENTS": [
     {
       "label": "Hardware",
-      "value": "Solo HW4 (AI4) o posterior (RDW, 3 y 16 nov 2026). Los coches HW3 quedan fuera; hoy tienen «Tesla Assisted Driving Basic», y FSD v14 Lite no está en Europa.",
+      "value": "Solo HW4 (AI4) o posterior (RDW, 3 y 16 nov 2026). Los coches HW3 quedan fuera; hoy tienen “Tesla Assisted Driving Basic”, y FSD v14 Lite no está en Europa.",
       "src": [
         "rdwnov",
         "rdw16",
@@ -568,7 +570,7 @@
     },
     {
       "label": "Si tu coche tiene HW3",
-      "value": "Los coches HW3 quedan fuera del despliegue actual. Hoy tienen «Tesla Assisted Driving Basic» y FSD v14 Lite no está en Europa, así que no hay fecha para ellos.",
+      "value": "Los coches HW3 quedan fuera del despliegue actual. Hoy tienen “Tesla Assisted Driving Basic” y FSD v14 Lite no está en Europa, así que no hay fecha para ellos.",
       "src": [
         "rdwnov",
         "rdw16",
@@ -606,17 +608,18 @@
   ],
   "WATCH": [
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. Una cuenta de seguimiento en X informa de que una versión 2 del borrador (D120043/02) figura ya en el registro de comitología; no es el acto final (sin confirmar).",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 17 dic por la tarde no hay decisión adoptada ni publicada.",
       "src": [
         "comit",
         "notan",
         "rdwdec",
         "euofficial",
-        "tadwatch"
+        "tadwatch",
+        "comit2"
       ]
     },
     {
-      "front": "Hoja de votos por país, incluido el voto de España: la hoja oficial (V120276/01) se ha publicado sin nombres de países (22 a favor, 1 abstención, 4 ausentes). Por población, la abstención sería Rumanía y España habría votado a favor (sin confirmar oficialmente). Alemania, Luxemburgo y Francia han confirmado su voto a favor.",
+      "front": "Hoja de votos por país, incluido el voto de España: la hoja oficial (V120276/01) se ha publicado sin nombres de países (22 a favor, 1 abstención, 4 ausentes). Por población, la abstención sería Rumanía y España habría votado a favor (sin confirmar oficialmente). Algunas cuentas en X difunden un desglose por país que incluye a España entre los 22 votos a favor y coincide con ese reparto, pero no citan una fuente oficial. Alemania, Luxemburgo y Francia han confirmado su voto a favor; según una respuesta del ministerio de Transportes austriaco recogida en X, Austria también votó a favor.",
       "src": [
         "comitvote",
         "evrom",
@@ -634,14 +637,15 @@
       ]
     },
     {
-      "front": "Primera tanda de actualizaciones OTA en los países nuevos, y si España está en ella.",
+      "front": "Primera tanda de actualizaciones OTA en los países nuevos, y si España está en ella. Autofácil (17 dic) escribe que, según Tesla, el sistema estará disponible en todos los países de la UE, incluida España, a finales de enero; Tesla solo ha dicho que el despliegue empezará cuando la Comisión publique la aprobación, sin fecha (sin confirmar).",
       "src": [
         "xtesla1",
-        "tad"
+        "tad",
+        "autofacil"
       ]
     },
     {
-      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página).",
+      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página, que el 17 dic seguía indicando “Suscripción próximamente”).",
       "src": [
         "ugeek",
         "lavanguardia",
@@ -649,9 +653,10 @@
       ]
     },
     {
-      "front": "Solución para los coches HW3 (v14 Lite, cambio de hardware o descuento por transferencia).",
+      "front": "Solución para los coches HW3 (v14 Lite, cambio de hardware o descuento por transferencia). El 17 dic se difundió que Tesla vuelve a permitir en Europa, España incluida, transferir a un coche nuevo el paquete FSD comprado antes (ahora “Tesla Assisted Driving Basic”); es una opción comercial para quien cambia de coche, no una versión para HW3.",
       "src": [
-        "ev"
+        "ev",
+        "tnwtransfer"
       ]
     },
     {
@@ -791,7 +796,7 @@
       "url": "https://usuariogeek.es/tesla-assisted-driving-espana/"
     },
     "larazon": {
-      "title": "Musk: «Me sorprendería que tardara más del primer trimestre»",
+      "title": "Musk: “Me sorprendería que tardara más del primer trimestre”",
       "site": "La Razón",
       "url": "https://www.larazon.es/tecnologia-consumo/movilidad/elon-musk-tesla-fsd-conduccion-autonoma-aprobacion-union-europea-2027_202611096af1d0b39a31a65adcd5ce92.html"
     },
@@ -821,12 +826,12 @@
       "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult"
     },
     "xtesla1": {
-      "title": "Tesla Europe en X: «EU countries have voted to approve Assisted Driving across the continent»",
+      "title": "Tesla Europe en X: “EU countries have voted to approve Assisted Driving across the continent”",
       "site": "X (@teslaeurope)",
       "url": "https://x.com/i/status/2132784551839637855"
     },
     "xtesla2": {
-      "title": "Tesla Europe en X: «Rollout will begin once the European Commission publishes approval»",
+      "title": "Tesla Europe en X: “Rollout will begin once the European Commission publishes approval”",
       "site": "X (@teslaeurope)",
       "url": "https://x.com/i/status/2132784660543390140"
     },
@@ -899,6 +904,26 @@
       "title": "Tesla FSD EU Vote Sheet Points to Romania as Lone Abstainer (16 dic 2026)",
       "site": "EV (eletric-vehicles.com)",
       "url": "https://eletric-vehicles.com/tesla/tesla-fsd-eu-vote-sheet-points-to-romania-as-lone-abstainer/"
+    },
+    "comit2": {
+      "title": "Registro de comitología de la UE: borrador D120043/02 (versión actualizada, dictamen positivo)",
+      "site": "Comisión Europea",
+      "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/2/consult"
+    },
+    "autofacil": {
+      "title": "La conducción autónoma supervisada de Tesla llegará a España a finales de enero (17 dic 2026)",
+      "site": "Autofácil",
+      "url": "https://www.autofacil.es/conduccion-autonoma-tesla-espana-fsd/"
+    },
+    "tnwtransfer": {
+      "title": "Tesla Assisted Driving / FSD transfers available again in Europe, Spain included (17 dic 2026)",
+      "site": "X (@TeslaNewswire)",
+      "url": "https://x.com/TeslaNewswire/status/2133606604935233795"
+    },
+    "evguru": {
+      "title": "Tesla Assisted Driving (FSD) en España: aval UE, sin activar (17 dic 2026)",
+      "site": "ev.guru",
+      "url": "https://ev.guru/es-es/revista/tesla-assisted-driving-fsd-ue-espana-2026/"
     }
   }
 }

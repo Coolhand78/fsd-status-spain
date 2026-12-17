@@ -1,5 +1,5 @@
 {
-  "UPDATED": "16 de diciembre de 2026, 11:14 (hora de Madrid)",
+  "UPDATED": "17 de diciembre de 2026, 11:18 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -7,22 +7,25 @@
     "confidence": "Media (2 de 3)",
     "quote": "«El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.»",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor. Falta que la Comisión adopte y publique la decisión; un portavoz de la Comisión dijo que será en enero.",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de «hacia mediados de enero».",
     "src": [
       "xtesla2",
       "rte",
       "elespanol",
-      "traficom"
+      "traficom",
+      "comitvote",
+      "agence"
     ]
   },
   "KEY_FACTS": [
     {
       "label": "Voto del TCMV",
-      "value": "Sí, el 15 dic 2026, por mayoría cualificada. Según un funcionario de la UE, 22 Estados votaron a favor, 1 se abstuvo, ninguno votó en contra y el resto no asistió (sin confirmar oficialmente). Alemania, Francia y Luxemburgo han confirmado su voto a favor. La hoja de votos por país no se ha publicado.",
+      "value": "Sí, el 15 dic 2026, por mayoría cualificada. La hoja oficial de votación (V120276/01) registra 22 Estados a favor, ninguno en contra, 1 abstención y 4 no representados, sin nombrar países. Por las cifras de población, la abstención coincide con Rumanía y las ausencias con Croacia, Chipre, Lituania y Eslovenia (deducción de terceros, sin confirmar por los gobiernos); de ser así, España estaría entre los 22 votos a favor. Alemania, Francia y Luxemburgo han confirmado su voto a favor.",
       "src": [
+        "comitvote",
+        "evrom",
+        "agence",
         "rte",
-        "notan",
-        "euofficial",
         "acl"
       ]
     },
@@ -150,15 +153,15 @@
   "STEPS": [
     {
       "title": "Voto del TCMV sobre el borrador D120043/01: hecho (15 dic 2026)",
-      "detail": "Aprobado por mayoría cualificada (al menos 15 de 27 Estados y el 65 % de la población). El texto del borrador no es público. Alemania, Francia y Luxemburgo han confirmado su voto a favor; el de España no se ha hecho público."
+      "detail": "Aprobado por mayoría cualificada: la hoja oficial de votación (V120276/01) registra 22 a favor, 0 en contra, 1 abstención y 4 no representados, que suman unos 423 millones de habitantes a favor (cerca del 94 % de la población de la UE). El texto del borrador no es público. Alemania, Francia y Luxemburgo han confirmado su voto a favor; España no lo ha confirmado oficialmente, aunque el reparto por población indica que votó a favor (sin confirmar)."
     },
     {
       "title": "Adopción y publicación por la Comisión Europea: pendiente",
-      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión; un funcionario de la UE sitúa la aprobación, como muy tarde, a finales de enero de 2027."
+      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, «hacia mediados de enero» según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027."
     },
     {
       "title": "Homologación UE de tipo concedida por el RDW: pendiente",
-      "detail": "Notificada a los Países Bajos o publicada en el Diario Oficial, la decisión autoriza al RDW a conceder la homologación válida en toda la UE. El RDW (15 dic) enumera los pasos siguientes: traducción del acto a todas las lenguas oficiales de la UE, publicación en el Diario Oficial y modificación de la homologación existente, un trámite administrativo."
+      "detail": "Notificada a los Países Bajos o publicada en el Diario Oficial, la decisión autoriza al RDW a conceder la homologación válida en toda la UE. El RDW (15 dic) enumera los pasos siguientes: traducción del acto a todas las lenguas oficiales de la UE, publicación en el Diario Oficial y modificación de la homologación existente, un trámite administrativo. Según el funcionario citado por Agence Europe, el RDW convertiría su homologación provisional en una válida en toda la UE «aproximadamente una semana después» de la decisión."
     },
     {
       "title": "Activación por actualización inalámbrica (OTA): pendiente",
@@ -190,6 +193,13 @@
       "text": "Riesgo político: el ETSC (Consejo Europeo de Seguridad en el Transporte) criticó el 15 dic la falta de transparencia del proceso y pidió publicar criterios y datos de seguridad. No bloquea el procedimiento, pero mantiene la presión sobre el seguimiento.",
       "src": [
         "etsc"
+      ]
+    },
+    {
+      "text": "Normas de tráfico nacionales: la Comisión recordó que siguen siendo competencia de cada Estado. En los países que exigen llevar las manos en el volante, el sistema «puede venderse, pero de facto no puede usarse»; según la Comisión, afecta a una minoría de Estados. No se ha encontrado una norma así en España.",
+      "src": [
+        "agence",
+        "dgt"
       ]
     }
   ],
@@ -478,7 +488,7 @@
     }
   ],
   "SPAIN_UNKNOWN": [
-    "Cómo votó España el 15 dic: la hoja de votos por país no se ha publicado. El recuento atribuido a un funcionario de la UE (22 a favor, 1 abstención, ningún voto en contra) no identifica a los países.",
+    "Cómo votó España el 15 dic: la hoja oficial de votación no nombra países. Por las cifras de población, España estaría entre los 22 votos a favor, pero el Gobierno no lo ha confirmado.",
     "Fecha de llegada, posición en la cola de países y si España estará en la primera tanda.",
     "Precio y condiciones en España (99 €/mes y prueba gratuita: sin confirmar).",
     "Las normas españolas de tráfico siguen aplicándose; no se ha encontrado un límite específico como el de Rumanía, donde el código prohíbe soltar el volante."
@@ -606,19 +616,21 @@
       ]
     },
     {
-      "front": "Hoja de votos por país, incluido el voto de España (Alemania y Luxemburgo han confirmado su voto a favor y El País informa de que Francia también votó a favor).",
+      "front": "Hoja de votos por país, incluido el voto de España: la hoja oficial (V120276/01) se ha publicado sin nombres de países (22 a favor, 1 abstención, 4 ausentes). Por población, la abstención sería Rumanía y España habría votado a favor (sin confirmar oficialmente). Alemania, Luxemburgo y Francia han confirmado su voto a favor.",
       "src": [
-        "notan",
+        "comitvote",
+        "evrom",
         "bmv",
         "elpais",
         "acl"
       ]
     },
     {
-      "front": "Ampliación de la homologación del RDW a los 27 Estados, tras la traducción y publicación del acto.",
+      "front": "Ampliación de la homologación del RDW a los 27 Estados, tras la traducción y publicación del acto (unos 7 días después de la decisión, según un funcionario de la Comisión).",
       "src": [
         "rdwapr",
-        "rdwdec"
+        "rdwdec",
+        "agence"
       ]
     },
     {
@@ -872,6 +884,21 @@
       "title": "Aviso sobre la versión 2 del borrador D120043/02 en el registro de comitología (16 dic 2026)",
       "site": "X (cuenta de seguimiento)",
       "url": "https://x.com/i/status/2133135946723778899"
+    },
+    "comitvote": {
+      "title": "V120276/01 - Formal results of voting (TCMV, 15 dic 2026)",
+      "site": "Registro de comitología de la Comisión Europea",
+      "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1"
+    },
+    "agence": {
+      "title": "Member States approve possibility of EU-wide authorisation for Tesla's assisted driving system (15 dic 2026)",
+      "site": "Agence Europe",
+      "url": "https://agenceurope.eu/en/bulletin/article/14004/6/member-states-approve-possibility-of-eu-wide-authorisation-for-teslas-assisted-driving-system"
+    },
+    "evrom": {
+      "title": "Tesla FSD EU Vote Sheet Points to Romania as Lone Abstainer (16 dic 2026)",
+      "site": "EV (eletric-vehicles.com)",
+      "url": "https://eletric-vehicles.com/tesla/tesla-fsd-eu-vote-sheet-points-to-romania-as-lone-abstainer/"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "UPDATED": "17 de diciembre de 2026, 19:14 (hora de Madrid)",
+  "UPDATED": "18 de diciembre de 2026, 11:14 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -7,7 +7,7 @@
     "confidence": "Media (2 de 3)",
     "quote": "“El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.”",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. A 17 dic por la tarde, el registro de comitología sigue mostrando el expediente en fase de dictamen positivo, sin decisión adoptada.",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 18 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial.",
     "src": [
       "xtesla2",
       "rte",
@@ -158,7 +158,7 @@
     },
     {
       "title": "Adopción y publicación por la Comisión Europea: pendiente",
-      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. Comprobado el 17 dic por la tarde: el registro de comitología recoge el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; no consta ninguna decisión adoptada."
+      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. A 17 dic por la tarde, el registro de comitología recogía el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; a 18 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial."
     },
     {
       "title": "Homologación UE de tipo concedida por el RDW: pendiente",
@@ -481,7 +481,7 @@
     },
     {
       "label": "Web de Tesla en España",
-      "value": "Anuncia que la suscripción estará “disponible próximamente”. Hoy solo se puede contratar Tesla Assisted Driving Basic. Comprobado el 17 dic 2026: la página sigue indicando “Suscripción próximamente”, sin precio.",
+      "value": "Anuncia que la suscripción estará “disponible próximamente”. Hoy solo se puede contratar Tesla Assisted Driving Basic. Comprobado el 18 dic 2026: la página sigue indicando “Suscripción próximamente”, sin precio.",
       "src": [
         "lavanguardia",
         "ugeek",
@@ -570,7 +570,7 @@
     },
     {
       "label": "Si tu coche tiene HW3",
-      "value": "Los coches HW3 quedan fuera del despliegue actual. Hoy tienen “Tesla Assisted Driving Basic” y FSD v14 Lite no está en Europa, así que no hay fecha para ellos.",
+      "value": "Los coches HW3 quedan fuera del despliegue actual. Hoy tienen «Tesla Assisted Driving Basic» y FSD v14 Lite no está en Europa, así que no hay fecha para ellos.",
       "src": [
         "rdwnov",
         "rdw16",
@@ -608,7 +608,7 @@
   ],
   "WATCH": [
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 17 dic por la tarde no hay decisión adoptada ni publicada.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 18 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
       "src": [
         "comit",
         "notan",
@@ -645,7 +645,7 @@
       ]
     },
     {
-      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página, que el 17 dic seguía indicando “Suscripción próximamente”).",
+      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página, que el 18 dic seguía indicando “Suscripción próximamente”).",
       "src": [
         "ugeek",
         "lavanguardia",
@@ -653,10 +653,12 @@
       ]
     },
     {
-      "front": "Solución para los coches HW3 (v14 Lite, cambio de hardware o descuento por transferencia). El 17 dic se difundió que Tesla vuelve a permitir en Europa, España incluida, transferir a un coche nuevo el paquete FSD comprado antes (ahora “Tesla Assisted Driving Basic”); es una opción comercial para quien cambia de coche, no una versión para HW3.",
+      "front": "Solución para los coches HW3 (v14 Lite, cambio de hardware o descuento por transferencia). El 17 dic se difundió que Tesla vuelve a permitir en Europa, España incluida, transferir a un coche nuevo el paquete FSD comprado antes (ahora “Tesla Assisted Driving Basic”); es una opción comercial para quien cambia de coche, no una versión para HW3. Ese mismo 17 dic por la noche, Tesla anunció el inicio del despliegue de FSD (Supervised) v14 Lite para Model 3 y Model Y con AI3/HW3 en Australia y Nueva Zelanda, pero sigue sin estar en Europa; además, según una segunda consulta de acceso a la información (ley neerlandesa WOO) al RDW difundida por Tobias Goebel el 16 dic, hasta el 15 dic Tesla tampoco había iniciado trámites de homologación en el RDW para una versión HW3 en la UE.",
       "src": [
         "ev",
-        "tnwtransfer"
+        "tnwtransfer",
+        "aunzv14lite",
+        "tpgoebelwoo"
       ]
     },
     {
@@ -924,6 +926,16 @@
       "title": "Tesla Assisted Driving (FSD) en España: aval UE, sin activar (17 dic 2026)",
       "site": "ev.guru",
       "url": "https://ev.guru/es-es/revista/tesla-assisted-driving-fsd-ue-espana-2026/"
+    },
+    "aunzv14lite": {
+      "title": "FSD Supervised v14 Lite now available in Australia & New Zealand for AI3 Model 3 & Model Y (17 dic 2026)",
+      "site": "X (@TeslaAUNZ)",
+      "url": "https://x.com/TeslaAUNZ/status/2133661009936257207"
+    },
+    "tpgoebelwoo": {
+      "title": "Segunda consulta WOO al RDW: Tesla no había iniciado a 15 dic trámites de homologación para HW3 en la UE (16 dic 2026)",
+      "site": "X (@tpgoebel)",
+      "url": "https://x.com/tpgoebel/status/2133148623651451373"
     }
   }
 }

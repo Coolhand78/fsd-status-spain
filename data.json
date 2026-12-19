@@ -1,5 +1,5 @@
 {
-  "UPDATED": "18 de diciembre de 2026, 11:14 (hora de Madrid)",
+  "UPDATED": "19 de diciembre de 2026, 11:18 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -7,7 +7,7 @@
     "confidence": "Media (2 de 3)",
     "quote": "“El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.”",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 18 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial.",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 19 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial.",
     "src": [
       "xtesla2",
       "rte",
@@ -158,7 +158,7 @@
     },
     {
       "title": "Adopción y publicación por la Comisión Europea: pendiente",
-      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. A 17 dic por la tarde, el registro de comitología recogía el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; a 18 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial."
+      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. A 17 dic por la tarde, el registro de comitología recogía el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; a 19 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial."
     },
     {
       "title": "Homologación UE de tipo concedida por el RDW: pendiente",
@@ -481,7 +481,7 @@
     },
     {
       "label": "Web de Tesla en España",
-      "value": "Anuncia que la suscripción estará “disponible próximamente”. Hoy solo se puede contratar Tesla Assisted Driving Basic. Comprobado el 18 dic 2026: la página sigue indicando “Suscripción próximamente”, sin precio.",
+      "value": "Anuncia que la suscripción estará “disponible próximamente”. Hoy solo se puede contratar Tesla Assisted Driving Basic. Comprobado el 19 dic 2026: la página sigue indicando “Suscripción próximamente”, sin precio.",
       "src": [
         "lavanguardia",
         "ugeek",
@@ -608,7 +608,7 @@
   ],
   "WATCH": [
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 18 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 19 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
       "src": [
         "comit",
         "notan",
@@ -645,7 +645,7 @@
       ]
     },
     {
-      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página, que el 18 dic seguía indicando “Suscripción próximamente”).",
+      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página, que el 19 dic seguía indicando “Suscripción próximamente”).",
       "src": [
         "ugeek",
         "lavanguardia",

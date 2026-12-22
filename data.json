@@ -1,5 +1,5 @@
 {
-  "UPDATED": "21 de diciembre de 2026, 11:10 (hora de Madrid)",
+  "UPDATED": "22 de diciembre de 2026, 11:16 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -7,7 +7,7 @@
     "confidence": "Media (2 de 3)",
     "quote": "“El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.”",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 21 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial.",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 22 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial.",
     "src": [
       "xtesla2",
       "rte",
@@ -363,6 +363,16 @@
   "ROLLOUT_NOTE": "Las fechas de los primeros coches en Bélgica, Eslovenia, Finlandia e Italia proceden de un informe de terceros y no están verificadas de forma independiente.",
   "STATEMENTS": [
     {
+      "date": "21 dic 2026",
+      "who": "Tesla Europe (X) y ASTRA (Suiza)",
+      "what": "Fuera de la UE, Tesla Europe anuncia el inicio del despliegue de Tesla Assisted Driving en Suiza (“A Christmas miracle now rolling out to Swiss owners”; “Local laws apply”). La oficina federal suiza de carreteras (ASTRA/OFROU) confirma a la agencia Keystone-SDA que ha homologado el sistema de forma independiente de la UE; el precio en Suiza es de 99 CHF/mes.",
+      "src": [
+        "xteslach",
+        "swich",
+        "rtsch"
+      ]
+    },
+    {
       "date": "15 dic 2026",
       "who": "Elon Musk (X)",
       "what": "Agradece a los países de la UE que votaron “de forma abrumadora” a favor de aprobar el FSD supervisado de Tesla en Europa, llamado allí Assisted Driving, y felicita al equipo de Tesla por años de análisis de apoyo.",
@@ -608,7 +618,7 @@
   ],
   "WATCH": [
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 21 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 22 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
       "src": [
         "comit",
         "notan",
@@ -637,11 +647,13 @@
       ]
     },
     {
-      "front": "Primera tanda de actualizaciones OTA en los países nuevos, y si España está en ella. Autofácil (17 dic) escribe que, según Tesla, el sistema estará disponible en todos los países de la UE, incluida España, a finales de enero; Tesla solo ha dicho que el despliegue empezará cuando la Comisión publique la aprobación, sin fecha (sin confirmar).",
+      "front": "Primera tanda de actualizaciones OTA en los países nuevos, y si España está en ella. Autofácil (17 dic) escribe que, según Tesla, el sistema estará disponible en todos los países de la UE, incluida España, a finales de enero; Tesla solo ha dicho que el despliegue empezará cuando la Comisión publique la aprobación, sin fecha (sin confirmar). Fuera de la UE, Suiza inició el despliegue el 21 dic (99 CHF/mes) tras la homologación independiente de ASTRA; en los 15 países nuevos de la UE no hay todavía tanda OTA.",
       "src": [
         "xtesla1",
         "tad",
-        "autofacil"
+        "autofacil",
+        "xteslach",
+        "swich"
       ]
     },
     {
@@ -936,6 +948,21 @@
       "title": "Segunda consulta WOO al RDW: Tesla no había iniciado a 15 dic trámites de homologación para HW3 en la UE (16 dic 2026)",
       "site": "X (@tpgoebel)",
       "url": "https://x.com/tpgoebel/status/2133148623651451373"
+    },
+    "xteslach": {
+      "title": "Tesla Europe en X: “A Christmas miracle now rolling out to Swiss owners”",
+      "site": "X (@teslaeurope)",
+      "url": "https://x.com/teslaeurope/status/2134954543490425252"
+    },
+    "swich": {
+      "title": "Tesla erhält Schweizer Zulassung für Fahrassistenten",
+      "site": "SWI swissinfo.ch (Keystone-SDA)",
+      "url": "https://www.swissinfo.ch/ger/tesla-erh%c3%a4lt-schweizer-zulassung-f%c3%bcr-fahrassistenten/92578316"
+    },
+    "rtsch": {
+      "title": "Conduite assistée : l'OFROU homologue le système de Tesla",
+      "site": "RTS",
+      "url": "https://www.rts.ch/info/suisse/2026/article/conduite-assistee-l-ofrou-homologue-le-systeme-de-tesla-29455871.html"
     }
   }
 }

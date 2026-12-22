@@ -30,7 +30,7 @@ def generic_my_car(data):
                   "Puedes comprobar el hardware de tu coche en Controles › Software › Información adicional del vehículo.",
          "src": (old.get("Hardware") or {}).get("src") or ["tad"]},
         {"label": "Si tu coche tiene HW3",
-         "value": "Los coches HW3 quedan fuera del despliegue actual. Hoy tienen «Tesla Assisted Driving Basic» y FSD v14 Lite no está en Europa, "
+         "value": "Los coches HW3 quedan fuera del despliegue actual. Hoy tienen “Tesla Assisted Driving Basic” y FSD v14 Lite no está en Europa, "
                   "así que no hay fecha para ellos.",
          "src": hw_req.get("src") or ["rdwnov", "rdw16", "ev"]},
     ]

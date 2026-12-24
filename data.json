@@ -1,5 +1,5 @@
 {
-  "UPDATED": "23 de diciembre de 2026, 11:16 (hora de Madrid)",
+  "UPDATED": "24 de diciembre de 2026, 11:11 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -7,7 +7,7 @@
     "confidence": "Media (2 de 3)",
     "quote": "“El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.”",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 23 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial. El 22 dic Alemania se adelantó: su ministerio de Transportes (BMV) aprobó el sistema reconociendo a nivel nacional la homologación neerlandesa (art. 39.5 del Reglamento UE 2018/858), y Tesla empezó ese mismo día el despliegue allí. España no ha seguido esa vía.",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 24 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial. El 22 dic Alemania se adelantó: su ministerio de Transportes (BMV) aprobó el sistema reconociendo a nivel nacional la homologación neerlandesa (art. 39.5 del Reglamento UE 2018/858), y Tesla empezó ese mismo día el despliegue allí. España no ha seguido esa vía.",
     "src": [
       "xtesla2",
       "rte",
@@ -662,7 +662,7 @@
   ],
   "WATCH": [
     {
-      "front": "Efecto Alemania: el 22 dic Alemania aprobó el sistema por vía nacional (art. 39.5) sin esperar a la Comisión. Vigilar si otros países, España incluida, siguen el mismo camino antes de la decisión de la UE prevista para mediados de enero de 2027. A 23 dic no consta ningún otro anuncio.",
+      "front": "Efecto Alemania: el 22 dic Alemania aprobó el sistema por vía nacional (art. 39.5) sin esperar a la Comisión. Vigilar si otros países, España incluida, siguen el mismo camino antes de la decisión de la UE prevista para mediados de enero de 2027. A 24 dic no consta ningún otro anuncio.",
       "src": [
         "bmv22",
         "notade",
@@ -670,7 +670,7 @@
       ]
     },
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 23 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 24 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
       "src": [
         "comit",
         "notan",

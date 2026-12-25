@@ -1,5 +1,5 @@
 {
-  "UPDATED": "24 de diciembre de 2026, 11:11 (hora de Madrid)",
+  "UPDATED": "25 de diciembre de 2026, 11:18 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -7,7 +7,7 @@
     "confidence": "Media (2 de 3)",
     "quote": "“El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.”",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 24 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial. El 22 dic Alemania se adelantó: su ministerio de Transportes (BMV) aprobó el sistema reconociendo a nivel nacional la homologación neerlandesa (art. 39.5 del Reglamento UE 2018/858), y Tesla empezó ese mismo día el despliegue allí. España no ha seguido esa vía.",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 25 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial. El 22 dic Alemania se adelantó: su ministerio de Transportes (BMV) aprobó el sistema reconociendo a nivel nacional la homologación neerlandesa (art. 39.5 del Reglamento UE 2018/858), y Tesla empezó ese mismo día el despliegue allí. España no ha seguido esa vía.",
     "src": [
       "xtesla2",
       "rte",
@@ -72,19 +72,19 @@
   "SCENARIOS": {
     "rapido": {
       "label": "Rápido",
-      "summary": "Estimación. La Comisión adopta la decisión antes de Navidad, se la notifica directamente a los Países Bajos (sin esperar los 20 días del Diario Oficial) y Tesla activa en cuanto entra en vigor, como hizo en los Países Bajos.",
+      "summary": "Estimación. No hubo adopción antes de Navidad; en el escenario más rápido restante, la Comisión adopta la decisión entre Navidad y principios de enero, se la notifica directamente a los Países Bajos (sin esperar los 20 días del Diario Oficial) y Tesla activa en cuanto entra en vigor, como hizo en los Países Bajos.",
       "milestones": [
         {
           "step": "Adopción y publicación de la Comisión",
-          "when": "Finales de diciembre de 2026"
+          "when": "Últimos días de diciembre de 2026 o primeros de enero de 2027"
         },
         {
           "step": "Entrada en vigor en la UE",
-          "when": "Finales de diciembre de 2026"
+          "when": "Últimos días de diciembre de 2026 o primeros de enero de 2027"
         },
         {
           "step": "Primeras activaciones en países nuevos (HW4, acceso anticipado)",
-          "when": "Últimos días de diciembre de 2026 o primeros días de enero de 2027"
+          "when": "Principios de enero de 2027"
         },
         {
           "step": "Disponibilidad amplia en España",
@@ -163,7 +163,7 @@
     },
     {
       "title": "Adopción y publicación por la Comisión Europea: pendiente",
-      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. A 17 dic por la tarde, el registro de comitología recogía el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; a 24 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial."
+      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. A 17 dic por la tarde, el registro de comitología recogía el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; a 25 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial."
     },
     {
       "title": "Homologación UE de tipo concedida por el RDW: pendiente",
@@ -534,7 +534,7 @@
     },
     {
       "label": "Web de Tesla en España",
-      "value": "Anuncia que la suscripción estará “disponible próximamente”. Hoy solo se puede contratar Tesla Assisted Driving Basic. Comprobado el 23 dic 2026: la página sigue indicando “Suscripción próximamente”, sin precio.",
+      "value": "Anuncia que la suscripción estará “disponible próximamente”. Hoy solo se puede contratar Tesla Assisted Driving Basic. Comprobado el 25 dic 2026: la página sigue indicando “Suscripción próximamente”, sin precio.",
       "src": [
         "lavanguardia",
         "ugeek",
@@ -662,7 +662,7 @@
   ],
   "WATCH": [
     {
-      "front": "Efecto Alemania: el 22 dic Alemania aprobó el sistema por vía nacional (art. 39.5) sin esperar a la Comisión. Vigilar si otros países, España incluida, siguen el mismo camino antes de la decisión de la UE prevista para mediados de enero de 2027. A 24 dic no consta ningún otro anuncio.",
+      "front": "Efecto Alemania: el 22 dic Alemania aprobó el sistema por vía nacional (art. 39.5) sin esperar a la Comisión. Vigilar si otros países, España incluida, siguen el mismo camino antes de la decisión de la UE prevista para mediados de enero de 2027. A 25 dic no consta ningún otro anuncio.",
       "src": [
         "bmv22",
         "notade",
@@ -670,7 +670,7 @@
       ]
     },
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 24 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 25 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
       "src": [
         "comit",
         "notan",
@@ -709,7 +709,7 @@
       ]
     },
     {
-      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página, comprobado el 23 dic: sigue indicando “Suscripción próximamente”).",
+      "front": "Precio y prueba gratuita en España (Cinco Días habla de 99 €/mes con IVA; Tesla España aún no lo muestra en su página, comprobado el 25 dic: sigue indicando “Suscripción próximamente”).",
       "src": [
         "ugeek",
         "lavanguardia",

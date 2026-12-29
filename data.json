@@ -1,13 +1,13 @@
 {
-  "UPDATED": "28 de diciembre de 2026, 11:17 (hora de Madrid)",
+  "UPDATED": "29 de diciembre de 2026, 11:18 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
-    "lead": "Enero de 2027 es la ventana más probable para las primeras activaciones en los 14 países nuevos que faltan, España incluida. Febrero es la cola creíble si la Comisión va al ritmo del precedente de Ford BlueCruise. No hay fecha para España: Tesla no la ha dado.",
+    "lead": "Enero de 2027 es la ventana más probable para las primeras activaciones en los 13 países nuevos que faltan, España incluida. Febrero es la cola creíble si la Comisión va al ritmo del precedente de Ford BlueCruise. No hay fecha para España: Tesla no la ha dado.",
     "confidence": "Media (2 de 3)",
     "quote": "“El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.”",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 28 dic sigue sin constar decisión adoptada ni publicación en el Diario Oficial. El 22 dic Alemania se adelantó: su ministerio de Transportes (BMV) aprobó el sistema reconociendo a nivel nacional la homologación neerlandesa (art. 39.5 del Reglamento UE 2018/858), y Tesla empezó ese mismo día el despliegue allí. España no ha seguido esa vía.",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 29 dic no se ha informado de ninguna decisión adoptada ni publicación en el Diario Oficial. El 22 dic Alemania se adelantó: su ministerio de Transportes (BMV) aprobó el sistema reconociendo a nivel nacional la homologación neerlandesa (art. 39.5 del Reglamento UE 2018/858), y Tesla empezó ese mismo día el despliegue allí. El 28 dic Suecia hizo lo mismo: su agencia de transportes (Transportstyrelsen) aceptó la homologación provisional neerlandesa sin esperar al trámite de la UE, y Tesla empezó el despliegue allí esa misma tarde. España no ha seguido esa vía.",
     "src": [
       "xtesla2",
       "rte",
@@ -17,7 +17,9 @@
       "agence",
       "comit2",
       "bmv22",
-      "notade"
+      "notade",
+      "transe",
+      "xteslase"
     ]
   },
   "KEY_FACTS": [
@@ -34,19 +36,21 @@
     },
     {
       "label": "Países de la UE con el sistema",
-      "value": "13 de 27: 12 antes del voto y Alemania desde el 22 dic 2026, por vía nacional",
+      "value": "14 de 27: 12 antes del voto, Alemania desde el 22 dic 2026 y Suecia desde el 28 dic 2026, ambas por vía nacional",
       "src": [
         "tad",
         "europapress",
-        "bmv22"
+        "bmv22",
+        "transe"
       ]
     },
     {
       "label": "Países nuevos que lo tendrían con la decisión de la UE",
-      "value": "14, España incluida (Alemania ya se ha adelantado)",
+      "value": "13, España incluida (Alemania y Suecia ya se han adelantado)",
       "src": [
         "notan",
-        "bmv22"
+        "bmv22",
+        "transe"
       ]
     },
     {
@@ -325,6 +329,15 @@
         "notade",
         "teslaratide"
       ]
+    },
+    {
+      "country": "Suecia",
+      "date": "28 dic 2026",
+      "note": "Aceptación nacional de la homologación provisional del RDW por Transportstyrelsen, sin esperar a la decisión de la Comisión",
+      "src": [
+        "transe",
+        "evwirese"
+      ]
     }
   ],
   "CERT_NOTE": "El certificado neerlandés es válido hasta el 10 abr 2029 (36 meses).",
@@ -384,10 +397,29 @@
         "teslaratide",
         "golemde"
       ]
+    },
+    {
+      "country": "Suecia",
+      "permit": "28 dic 2026",
+      "first": "28 dic (anuncio de Tesla Europe en X: “Rollout starts now”)",
+      "days": "0 días",
+      "src": [
+        "transe",
+        "xteslase",
+        "evwirese"
+      ]
     }
   ],
   "ROLLOUT_NOTE": "Las fechas de los primeros coches en Bélgica, Eslovenia, Finlandia e Italia proceden de un informe de terceros y no están verificadas de forma independiente.",
   "STATEMENTS": [
+    {
+      "date": "28 dic 2026",
+      "who": "Transportstyrelsen (agencia sueca de transportes)",
+      "what": "“Dado que la función ha sido aceptada por la UE tras una serie de cambios, no hay motivo para esperar al proceso administrativo de elaboración de una homologación de tipo de la UE” (traducción del sueco).",
+      "src": [
+        "transe"
+      ]
+    },
     {
       "date": "22 dic 2026",
       "who": "Ministerio Federal de Transportes de Alemania (BMV)",
@@ -650,7 +682,7 @@
     "Adopción rápida de la decisión por la Comisión y notificación directa a los Países Bajos.",
     "Entrada en vigor inmediata en lugar de los 20 días del Diario Oficial.",
     "Preparación ya hecha: Tesla dice que el software está listo y ya ha desplegado el sistema en 12 países.",
-    "Precedente alemán: un Estado puede aprobarlo por su cuenta reconociendo la homologación neerlandesa (art. 39.5), como hizo Alemania el 22 dic 2026."
+    "Precedentes alemán y sueco: un Estado puede aprobarlo por su cuenta reconociendo la homologación neerlandesa, como hicieron Alemania el 22 dic 2026 (art. 39.5) y Suecia el 28 dic 2026."
   ],
   "LATER": [
     "Vacaciones de Navidad.",
@@ -662,15 +694,18 @@
   ],
   "WATCH": [
     {
-      "front": "Efecto Alemania: el 22 dic Alemania aprobó el sistema por vía nacional (art. 39.5) sin esperar a la Comisión. Vigilar si otros países, España incluida, siguen el mismo camino antes de la decisión de la UE prevista para mediados de enero de 2027. A 28 dic no consta ningún otro anuncio.",
+      "front": "Efecto Alemania: el 22 dic Alemania aprobó el sistema por vía nacional (art. 39.5) sin esperar a la Comisión. Vigilar si otros países, España incluida, siguen el mismo camino antes de la decisión de la UE prevista para mediados de enero de 2027. El 28 dic Suecia siguió el mismo camino (Transportstyrelsen aceptó la homologación provisional neerlandesa) y Tesla inició allí el despliegue. A 29 dic no consta ningún anuncio de España: según Motor16 (28 dic), ni la DGT ni el Ministerio de Industria han aclarado cómo se aplicará.",
       "src": [
         "bmv22",
         "notade",
-        "teslaratide"
+        "teslaratide",
+        "transe",
+        "xteslase",
+        "motor16"
       ]
     },
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 28 dic no consta decisión adoptada ni publicación en el Diario Oficial.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 29 dic no se ha informado de ninguna decisión adoptada ni publicación en el Diario Oficial.",
       "src": [
         "comit",
         "notan",
@@ -699,13 +734,15 @@
       ]
     },
     {
-      "front": "Primera tanda de actualizaciones OTA en los países nuevos, y si España está en ella. Autofácil (17 dic) escribe que, según Tesla, el sistema estará disponible en todos los países de la UE, incluida España, a finales de enero; Tesla solo ha dicho que el despliegue empezará cuando la Comisión publique la aprobación, sin fecha (sin confirmar). Fuera de la UE, Suiza inició el despliegue el 21 dic (99 CHF/mes) tras la homologación independiente de ASTRA; en los 14 países restantes de la UE no hay todavía tanda OTA.",
+      "front": "Primera tanda de actualizaciones OTA en los países nuevos, y si España está en ella. Autofácil (17 dic) escribe que, según Tesla, el sistema estará disponible en todos los países de la UE, incluida España, a finales de enero; Tesla solo ha dicho que el despliegue empezará cuando la Comisión publique la aprobación, sin fecha (sin confirmar). Fuera de la UE, Suiza inició el despliegue el 21 dic (99 CHF/mes) tras la homologación independiente de ASTRA; en los 13 países restantes de la UE no hay todavía tanda OTA. Suecia empezó a recibirlo el 28 dic por vía nacional. Fuera de Europa, Tesla Europe anunció el 28 dic que llegará “pronto” a Arabia Saudí, sin fecha ni precio.",
       "src": [
         "xtesla1",
         "tad",
         "autofacil",
         "xteslach",
-        "swich"
+        "swich",
+        "xteslase",
+        "xteslasa"
       ]
     },
     {
@@ -740,7 +777,7 @@
       ]
     }
   ],
-  "CONCLUSION": "Las primeras activaciones en España llegarían probablemente a principios o mediados de enero de 2027 para propietarios HW4 con acceso anticipado, y la disponibilidad amplia entre finales de enero y febrero; en febrero entero si se sigue el ritmo de BlueCruise. Tesla no ha anunciado ninguna fecha para España. Alemania ya lo tiene desde el 22 dic 2026 por vía nacional; España podría adelantarse igual si el Ministerio de Transportes o la DGT lo decidieran, pero no hay ningún anuncio.",
+  "CONCLUSION": "Las primeras activaciones en España llegarían probablemente a principios o mediados de enero de 2027 para propietarios HW4 con acceso anticipado, y la disponibilidad amplia entre finales de enero y febrero; en febrero entero si se sigue el ritmo de BlueCruise. Tesla no ha anunciado ninguna fecha para España. Alemania (desde el 22 dic 2026) y Suecia (desde el 28 dic 2026) ya lo tienen por vía nacional; España podría adelantarse igual si el Ministerio de Transportes o la DGT lo decidieran, pero no hay ningún anuncio.",
   "SOURCES": {
     "muse": {
       "title": "Informe de terceros sobre el despliegue del FSD en Europa y España",
@@ -1046,6 +1083,31 @@
       "title": "Eduardo Arcos: Model 3 sin HW4 con placa de pruebas de la DGT en Madrid",
       "site": "X (@earcos)",
       "url": "https://x.com/earcos/status/2136822787553497460"
+    },
+    "transe": {
+      "title": "Transportstyrelsens syn på avancerade förarstödssystem i Sverige (actualizado el 28 dic 2026)",
+      "site": "Transportstyrelsen",
+      "url": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/transportstyrelsens-syn-pa-avancerade-forarstodssystem-i-sverige/"
+    },
+    "xteslase": {
+      "title": "Tesla Europe: “🇸🇪 Rollout starts now” (28 dic 2026)",
+      "site": "X (@teslaeurope)",
+      "url": "https://x.com/teslaeurope/status/2137576896334627071"
+    },
+    "xteslasa": {
+      "title": "Tesla Europe: “🇸🇦 Rolling out soon” (28 dic 2026)",
+      "site": "X (@teslaeurope)",
+      "url": "https://x.com/teslaeurope/status/2137624658879115328"
+    },
+    "evwirese": {
+      "title": "Tesla Assisted Driving (TAD)/FSD Supervised starts rollout in Sweden (28 dic 2026)",
+      "site": "EVwire",
+      "url": "https://evwire.com/p/tesla-assisted-driving-tad-fsd-sweden-rollout"
+    },
+    "motor16": {
+      "title": "Tesla TAD España: el FSD supervisado de nivel 2 ya se activa en Alemania y aquí sigue bloqueado por Bruselas (28 dic 2026)",
+      "site": "Motor16",
+      "url": "https://www.motor16.com/tecnologia/tesla-tad-espana-fsd-supervisado/"
     }
   }
 }

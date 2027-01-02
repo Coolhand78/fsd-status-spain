@@ -1,5 +1,5 @@
 {
-  "UPDATED": "1 de enero de 2027, 11:17 (hora de Madrid)",
+  "UPDATED": "2 de enero de 2027, 11:12 (hora de Madrid)",
   "NEXT_UPDATE": "todos los días hacia las 11:00 (hora de Madrid)",
   "HERO": {
     "window": "Enero de 2027",
@@ -7,7 +7,7 @@
     "confidence": "Media (2 de 3)",
     "quote": "“El despliegue comenzará en cuanto la Comisión Europea publique la aprobación: el software está listo.”",
     "quoteCite": "Tesla Europe en X, 15 dic 2026 (11:27 hora de Madrid), recogido por Reuters",
-    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 1 ene 2027 no se ha informado de ninguna decisión adoptada ni publicación en el Diario Oficial. El 22 dic Alemania se adelantó: su ministerio de Transportes (BMV) aprobó el sistema reconociendo a nivel nacional la homologación neerlandesa (art. 39.5 del Reglamento UE 2018/858), y Tesla empezó ese mismo día el despliegue allí. El 28 dic Suecia hizo lo mismo: su agencia de transportes (Transportstyrelsen) aceptó la homologación provisional neerlandesa sin esperar al trámite de la UE, y Tesla empezó el despliegue allí esa misma tarde. El 29 dic el ministerio de Transportes austriaco (BMIMI) situó la homologación válida en toda la UE “hacia mediados o finales de enero de 2027”, según el plazo indicado por la Comisión y el RDW. España no ha seguido la vía nacional.",
+    "status": "El 15 dic 2026 el comité técnico de la UE (TCMV) votó a favor: según la hoja oficial de votación, 22 Estados a favor, ninguno en contra y 1 abstención. Falta que la Comisión adopte y publique la decisión; un portavoz dijo que será en enero y un funcionario citado por Agence Europe habla de “hacia mediados de enero”. El registro de comitología mostraba a 17 dic el expediente en fase de dictamen positivo, y a 2 ene 2027 no se ha informado de ninguna decisión adoptada ni publicación en el Diario Oficial. El 22 dic Alemania se adelantó: su ministerio de Transportes (BMV) aprobó el sistema reconociendo a nivel nacional la homologación neerlandesa (art. 39.5 del Reglamento UE 2018/858), y Tesla empezó ese mismo día el despliegue allí. El 28 dic Suecia hizo lo mismo: su agencia de transportes (Transportstyrelsen) aceptó la homologación provisional neerlandesa sin esperar al trámite de la UE, y Tesla empezó el despliegue allí esa misma tarde. El 29 dic el ministerio de Transportes austriaco (BMIMI) situó la homologación válida en toda la UE “hacia mediados o finales de enero de 2027”, según el plazo indicado por la Comisión y el RDW. España no ha seguido la vía nacional.",
     "src": [
       "xtesla2",
       "rte",
@@ -169,7 +169,7 @@
     },
     {
       "title": "Adopción y publicación por la Comisión Europea: pendiente",
-      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. A 17 dic por la tarde, el registro de comitología recogía el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; a 1 ene 2027 sigue sin constar decisión adoptada ni publicación en el Diario Oficial. El ministerio austriaco (BMIMI) informó el 29 dic de que la Comisión y el RDW dan como horizonte “mediados o finales de enero de 2027”."
+      "detail": "La Comisión debe adoptar la decisión, pero no tiene plazo legal. Prevista en enero según un portavoz de la Comisión, “hacia mediados de enero” según un funcionario citado por Agence Europe; otro funcionario de la UE la sitúa, como muy tarde, a finales de enero de 2027. A 17 dic por la tarde, el registro de comitología recogía el expediente con dictamen positivo del TCMV y una versión 2 del borrador (D120043/02, marcada como “updated version”), todavía en fase de borrador; a 2 ene 2027 sigue sin constar decisión adoptada ni publicación en el Diario Oficial. El ministerio austriaco (BMIMI) informó el 29 dic de que la Comisión y el RDW dan como horizonte “mediados o finales de enero de 2027”."
     },
     {
       "title": "Homologación UE de tipo concedida por el RDW: pendiente",
@@ -705,7 +705,7 @@
   ],
   "WATCH": [
     {
-      "front": "Efecto Alemania: el 22 dic Alemania aprobó el sistema por vía nacional (art. 39.5) sin esperar a la Comisión. Vigilar si otros países, España incluida, siguen el mismo camino antes de la decisión de la UE prevista para mediados de enero de 2027. El 28 dic Suecia siguió el mismo camino (Transportstyrelsen aceptó la homologación provisional neerlandesa) y Tesla inició allí el despliegue. A 1 ene 2027 no consta ningún anuncio de España: según Motor16 (28 dic), ni la DGT ni el Ministerio de Industria han aclarado cómo se aplicará. En cambio, Austria aclaró el 29 dic que su normativa nacional aún no permite usarlo. Polonia tampoco se adelantará: aunque su autoridad técnica (TDT) confirmó el 28 dic que votó a favor en el TCMV, según Final Proof Mag (31 dic) el regulador TDT no ha reconocido la homologación neerlandesa, Tesla no ha presentado solicitud allí y esperará a la decisión de la Comisión.",
+      "front": "Efecto Alemania: el 22 dic Alemania aprobó el sistema por vía nacional (art. 39.5) sin esperar a la Comisión. Vigilar si otros países, España incluida, siguen el mismo camino antes de la decisión de la UE prevista para mediados de enero de 2027. El 28 dic Suecia siguió el mismo camino (Transportstyrelsen aceptó la homologación provisional neerlandesa) y Tesla inició allí el despliegue. A 2 ene 2027 no consta ningún anuncio de España: según Motor16 (28 dic), ni la DGT ni el Ministerio de Industria han aclarado cómo se aplicará. En cambio, Austria aclaró el 29 dic que su normativa nacional aún no permite usarlo. Polonia tampoco se adelantará: aunque su autoridad técnica (TDT) confirmó el 28 dic que votó a favor en el TCMV, según Final Proof Mag (31 dic) el regulador TDT no ha reconocido la homologación neerlandesa, Tesla no ha presentado solicitud allí y esperará a la decisión de la Comisión.",
       "src": [
         "bmv22",
         "notade",
@@ -719,7 +719,7 @@
       ]
     },
     {
-      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 1 ene 2027 no se ha informado de ninguna decisión adoptada ni publicación en el Diario Oficial. El 29 dic el ministerio austriaco situó la homologación UE hacia mediados o finales de enero de 2027.",
+      "front": "Publicación de la decisión de la Comisión D120043/01, prevista en enero de 2027, y su publicación en el Diario Oficial. El registro de comitología recoge ya una versión 2 del borrador (D120043/02, “updated version”, creada el 15 dic y actualizada el 16 dic), con el expediente en fase de dictamen positivo; sigue siendo un borrador, no el acto final. A 2 ene 2027 no se ha informado de ninguna decisión adoptada ni publicación en el Diario Oficial. El 29 dic el ministerio austriaco situó la homologación UE hacia mediados o finales de enero de 2027.",
       "src": [
         "comit",
         "notan",
